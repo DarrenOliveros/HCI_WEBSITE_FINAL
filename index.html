@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Learn Computer Science with DarrenTech Academy – beginner-friendly, self-paced, and practical." />
+  <title>DarrenTech Academy | Computer Science Online Course</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css?family=Poppins:400,600,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>PC</text></svg>" type="image/svg+xml">
+</head>
+
+<body>
+  <div class="container">
+    
+    <!-- NAVBAR -->
+    <div class="header">
+      <nav class="nav">
+        <a href="#home" class="active-link">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Programs</a>
+        <a href="#services">Course Benefits</a>
+        <a href="#join">Join Us</a>
+      </nav>
+    </div>
+
+    <!-- HOME -->
+    <section id="home" class="main home-section">
+      <div class="intro-wrapper">
+        <div class="floating-bg"></div>
+        <h2>Welcome to</h2>
+        <h1 class="animated-title">DarrenTech Academy</h1>
+        <div class="role">Learn Computer Science Anytime, Anywhere.</div>
+        <p class="intro-text">
+          Your journey to becoming a skilled developer starts here.  
+          Learn programming, web development, system design, AI fundamentals,  
+          and more — all in one place.
+        </p>
+        <div class="btn-group">
+          <button class="hire-btn" onclick="document.querySelector('#services').scrollIntoView({behavior:'smooth'})">
+            View Course Benefits
+          </button>
+          <button class="contact-btn" onclick="document.querySelector('#join').scrollIntoView({behavior:'smooth'})">
+            Join Our Academy
+          </button>
+        </div>
+
+        <!-- STATS -->
+        <div class="stats">
+          <div><span class="counter">500</span>+ Students</div>
+          <div><span class="counter">6</span> Programs</div>
+          <div><span class="counter">4.9</span> Rating</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT US -->
+    <section id="about" class="main about-section">
+      <div class="about-container-wide">
+        <h1>About Our Academy</h1>
+        <p>
+          DarrenTech Academy is a student-friendly learning platform designed to make  
+          Computer Science easier, clearer, and more enjoyable for everyone. Our  
+          academy focuses on practical computer education by offering simplified  
+          lessons, real examples, and guided exercises that help beginners understand  
+          even the most complex concepts.
+        </p>
+        <p>
+          Our mission is to build confidence in learners by teaching essential  
+          digital skills such as programming, web development, computer fundamentals,  
+          and problem-solving. We aim to equip students with skills that are relevant  
+          in both academic and real-world environments.
+        </p>
+        <p>
+          Unlike traditional learning setups, DarrenTech Academy provides flexible,  
+          self-paced material so students can learn comfortably at their own speed.  
+          Every module is structured to help learners move from curiosity to  
+          competence, making the journey smooth and motivating.
+        </p>
+        <p>
+          Whether you are a beginner exploring technology for the first time or a  
+          student strengthening your foundational knowledge, DarrenTech Academy is  
+          here to guide your growth—one lesson at a time.
+        </p>
+      </div>
+    </section>
+
+    <!-- PROGRAMS -->
+    <section id="skills" class="main expertise-section">
+      <div class="expertise-wrapper">
+        <h1>Our Programs</h1>
+        <div class="expertise-grid">
+
+          <div class="expertise-card">
+            <i class="fas fa-code fa-2x icon"></i>
+            <h2>Web Development</h2>
+            <ul>
+              <li>HTML, CSS, JavaScript</li>
+              <li>Responsive Design</li>
+              <li>Frontend Framework Basics</li>
+              <li>Web Hosting & Deployment</li>
+            </ul>
+          </div>
+
+          <div class="expertise-card">
+            <i class="fas fa-terminal fa-2x icon"></i>
+            <h2>Programming Fundamentals</h2>
+            <ul>
+              <li>Python Basics</li>
+              <li>Problem Solving</li>
+              <li>Logic Building</li>
+              <li>Data Structures Intro</li>
+            </ul>
+          </div>
+
+          <div class="expertise-card">
+            <i class="fas fa-microchip fa-2x icon"></i>
+            <h2>Computer Science Essentials</h2>
+            <ul>
+              <li>Algorithms Basics</li>
+              <li>Memory & OS Concepts</li>
+              <li>Database Introduction</li>
+              <li>Networking Fundamentals</li>
+            </ul>
+          </div>
+
+          <div class="expertise-card">
+            <i class="fas fa-tools fa-2x icon"></i>
+            <h2>Applied Tech Skills</h2>
+            <ul>
+              <li>Version Control (Git)</li>
+              <li>Debugging Techniques</li>
+              <li>API Basics</li>
+              <li>Real-World Mini Projects</li>
+            </ul>
+          </div>
+
+          <div class="expertise-card">
+            <i class="fas fa-shield-alt fa-2x icon"></i>
+            <h2>Cybersecurity Basics</h2>
+            <ul>
+              <li>Digital Safety</li>
+              <li>Password Management</li>
+              <li>Common Threat Awareness</li>
+              <li>Secure Browsing Practices</li>
+            </ul>
+          </div>
+
+          <div class="expertise-card">
+            <i class="fas fa-brain fa-2x icon"></i>
+            <h2>AI & Machine Learning Intro</h2>
+            <ul>
+              <li>Understanding AI</li>
+              <li>Basic ML Concepts</li>
+              <li>Real Examples</li>
+              <li>Beginner Projects</li>
+            </ul>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- COURSE BENEFITS -->
+    <section id="services" class="main services-section">
+      <div class="services-wrapper">
+        <h1 class="services-title">Course Benefits</h1>
+        <div class="services-grid">
+
+          <div class="service-card">
+            <i class="fas fa-briefcase fa-2x icon"></i>
+            <h2>Industry-Ready Skills</h2>
+            <ul>
+              <li>Hands-on coding challenges</li>
+              <li>Real-world examples</li>
+              <li>Practical exercises</li>
+            </ul>
+          </div>
+
+          <div class="service-card">
+            <i class="fas fa-user-graduate fa-2x icon"></i>
+            <h2>Beginner Friendly</h2>
+            <ul>
+              <li>Step-by-step lessons</li>
+              <li>No prior experience needed</li>
+              <li>Simple explanations</li>
+            </ul>
+          </div>
+
+          <div class="service-card">
+            <i class="fas fa-clock fa-2x icon"></i>
+            <h2>Flexible Learning</h2>
+            <ul>
+              <li>Self-paced modules</li>
+              <li>Accessible anytime</li>
+              <li>Short but powerful lessons</li>
+            </ul>
+          </div>
+
+          <div class="service-card">
+            <i class="fas fa-certificate fa-2x icon"></i>
+            <h2>Certification</h2>
+            <ul>
+              <li>Certificate of Completion</li>
+              <li>Portfolio Projects</li>
+              <li>Student Ranking System</li>
+            </ul>
+          </div>
+
+          <div class="service-card">
+            <i class="fas fa-map-signs fa-2x icon"></i>
+            <h2>Career Guidance</h2>
+            <ul>
+              <li>Tech Career Roadmaps</li>
+              <li>Resume Tips</li>
+              <li>Beginner Portfolio Building</li>
+            </ul>
+          </div>
+
+          <div class="service-card">
+            <i class="fas fa-heart fa-2x icon"></i>
+            <h2>Build Confidence</h2>
+            <ul>
+              <li>Learn at your own pace</li>
+              <li>Friendly learning style</li>
+              <li>Start from zero easily</li>
+            </ul>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- JOIN US - FIXED VERTICAL LAYOUT -->
+    <section id="join" class="main contact-section">
+      <div class="contact-heading">
+        <h1>Join DarrenTech Academy</h1>
+        <p>
+          Learn computer science in the simplest and most effective way.<br>
+          Sign up and start your journey today!
+        </p>
+      </div>
+
+      <!-- CONTACT CARDS -->
+      <div class="contact-grid">
+        <div class="contact-card">
+          <h2>Email</h2>
+  <!-- Added icon -->
+          <p>
+            <a href="mailto:darren.oliveros.958@gmail.com">
+              darren.oliveros.958@gmail.com
+            </a>
+          </p>
+        </div>
+
+        <div class="contact-card">
+          <h2>Facebook Page</h2>
+          <p>
+            <a href="https://facebook.com/DarrenTechAcademy" target="_blank">
+              @DarrenTechAcademy
+            </a>
+          </p>
+        </div>
+
+        <div class="contact-card">
+          <h2>YouTube Channel</h2>
+          <p>
+            <a href="https://www.youtube.com/@Azthelus" target="_blank">
+              @DarrenTechAcademy
+            </a>
+          </p>
+        </div>
+      </div>
+
+      <!-- ENROLL FORM -->
+      <div class="enroll-form">
+        <input type="email" placeholder="Enter your email to join" required />
+        <button>Join Now</button>
+      </div>
+    </section>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
+
+
+
+
+
